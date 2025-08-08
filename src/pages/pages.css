@@ -1,0 +1,738 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+.card {
+  border: 1px solid #1e1e1e;
+  border-radius: 10px;
+  width: 400px;
+  padding: 5px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+.card:hover {
+  cursor: pointer;
+  transform: scale(1.03);
+}
+.card-img {
+  width: 100%;
+  height: 250px;
+  border-radius: 10px;
+}
+.card-price {
+  color: #ffbd59;
+  padding: 10px;
+}
+.card-name {
+  padding: 10px;
+  font-weight: bold;
+  font-size: large;
+}
+.card-btn {
+  margin-left: 195px;
+  margin-bottom: 10px;
+  display: flex;
+  background-color: #ffbd59;
+  align-items: center;
+  color: white;
+}
+.btn-icon {
+  font-size: small;
+  color: white;
+  padding: 2px;
+}
+.container {
+  height: 100vh;
+}
+.herosection {
+  width: 100%;
+  height: 100vh;
+  background: linear-gradient(to top, rgba(0, 0, 0, 0.919), rgba(11, 11, 11, 0)),
+    url("img/cam.png") no-repeat center center;
+  background-size: cover;
+  background-position: center;
+}
+.herotext {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+  gap: 20px;
+}
+.herobtn {
+  display: flex;
+  gap: 20px;
+}
+.services {
+  gap: 30px;
+  height: auto;
+  display: flex;
+  flex-direction: column;
+  padding: 20px;
+  justify-content: center;
+  align-items: center;
+  margin-top: 15px;
+  margin-bottom: 30px;
+}
+.serviceSection {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 30px;
+  justify-content: space-around;
+  flex: 1 1 300px;
+  max-width: 1200px; 
+}
+.ser {
+  max-width: 300px; 
+  padding: 15px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+  box-sizing: border-box;
+  box-shadow: rgba(184, 184, 184, 0.123) 2px 2px 5px 5px;
+}
+.ser:hover{
+  cursor: pointer;
+  transform: scale(1.03);
+}
+.team{
+   gap: 30px;
+  height: auto;
+  display: flex;
+  flex-direction: column;
+  padding: 20px;
+  justify-content: center;
+  align-items: center;
+}
+.circle{
+  border-radius: 50%;
+  border: 1px solid ;
+  overflow: hidden;
+  width: 150px;
+  height: 150px;
+}
+.circle img{
+width: 100%;
+  height: 100%;
+  object-fit: cover; 
+}
+.teamdesp{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+.teams{
+  display: flex;
+  justify-content: space-around;
+  gap: 50px;
+}
+
+.form{
+  border: white 1px solid;
+}
+form{
+  display: flex;
+  flex-direction: column;
+  padding:50px;
+  gap: 20px;
+}
+input, textarea{
+  border-radius: 10px;
+  padding: 10px;
+  background: transparent;
+  color: white;
+  border: 2px solid ;
+}
+.twosection{
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  justify-content: space-around;
+  padding: 15px;
+}
+.firstsection{
+width: 45%;
+}
+.sndsection{
+width:50%;
+overflow: hidden;
+}
+.sndsection img{
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.contacttop{
+   width: 100%;
+  height: 250px;
+  background: linear-gradient(to top, rgba(0, 0, 0, 0.919), rgba(11, 11, 11, 0)),
+    url("https://i.pinimg.com/736x/01/dc/01/01dc01dc5131ceafbe57ab780a9a9056.jpg") no-repeat center center;
+  background-size: cover;
+  background-position: center;
+ display: flex;
+ align-items: center;
+ justify-content: center;
+ flex-direction: column;
+ gap: 15px;
+}
+.contacttop h1{
+  font-size: 50px;
+}
+.othercontact{
+display: flex;
+gap: 80px;
+justify-content: space-around;
+padding: 20px;
+flex-wrap: wrap;
+margin-top: 50px;
+}
+.contactcard:hover{
+  transform: scale(1.05);
+}
+.contactcard{
+display: flex;
+flex-direction: column;
+align-items: center;
+box-shadow: rgba(184, 184, 184, 0.123) 2px 2px 5px 5px;
+padding: 30px;
+gap: 50px;
+}
+.contactcard i {
+  font-size: 35px;
+}
+.contactcard a:hover{
+  color: #ffbd59 !important;
+  transform: scale(1.03);
+}
+.expcard{
+  display: flex;
+  gap: 30px;
+   box-shadow: rgba(184, 184, 184, 0.385) 2px 2px 5px 5px;
+   padding: 20px;
+   align-items: center;
+}
+.experience{
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.experience button{
+  max-width: 130px;
+}
+.explink{
+  display: flex;
+  justify-content: space-between;
+}
+.square{
+  border-radius: 50%;
+  border: 1px solid ;
+  overflow: hidden;
+  width: 200px;
+  height: 200px;
+}
+.square img{
+width: 100%;
+  height: 100%;
+  object-fit: cover; 
+}
+
+.gallery-container {
+  padding: 40px 20px;
+  max-width: 1200px;
+  margin: auto;
+}
+
+.gallery-heading {
+  font-size: 2.2rem;
+  text-align: center;
+  margin-bottom: 30px;
+  font-weight: bold;
+  color:#ffbd59;
+}
+
+.gallery-controls{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 50px;
+}
+.sort-select, option{
+  height: 40px;
+  padding: 5px;
+  border-radius: 5px 0px 0px 5px  ;
+  background: black;
+  color: white;
+  border: 1px solid;
+}
+.search-bar{
+   height: 40px;
+  padding: 5px;
+  width: 450px;
+  border-radius: 0px 5px 5px 0px ;
+  border: 1px solid;
+}
+.gallery-grid {
+  column-count: 3;
+  column-gap: 20px;
+}
+
+@media (max-width: 900px) {
+  .gallery-grid {
+    column-count: 2;
+  }
+}
+
+@media (max-width: 600px) {
+  .gallery-grid {
+    column-count: 1;
+  }
+}
+
+.gallery-card {
+  display: inline-block;
+  margin-bottom: 20px;
+  width: 100%;
+  break-inside: avoid;
+  position: relative;
+  overflow: hidden;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.gallery-img {
+  width: 100%;
+  height: auto;
+  display: block;
+  object-fit: cover;
+  transition: transform 0.3s ease;
+}
+
+.gallery-card:hover .gallery-img {
+  transform: scale(1.03);
+}
+
+.hover-overlay {
+  position: absolute;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.432);
+  color: #fff;
+  padding: 10px 12px;
+  font-size: 14px;
+  width: 100%;
+  text-align: left;
+  opacity: 0;
+  transition: opacity 0.3s ease;
+  pointer-events: none;
+}
+
+.gallery-card:hover .hover-overlay {
+  opacity: 1;
+}
+.modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.85);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 9999;
+}
+
+.modal-content {
+  position: relative;
+  max-width: 90%;
+  max-height: 90%;
+  overflow: auto;
+  background: #ffffff;
+  padding: 20px;
+  border-radius: 8px;
+  color: black;
+  text-align: center;
+}
+
+.modal-image {
+  max-width: 100%;
+  max-height: 70vh;
+  border-radius: 6px;
+  margin-bottom: 20px;
+}
+
+.modal-info h2 {
+  margin: 10px 0 5px;
+  font-size: 1.5rem;
+  color: #ffbd59;
+}
+
+.modal-close {
+  position: absolute;
+  top: 10px;
+  right: 15px;
+  font-size: 2rem;
+  background: none;
+  border: none;
+  color: #fff;
+  cursor: pointer;
+}
+.portfolio-container {
+  max-width: 1200px;
+  margin: auto;
+  padding: 40px 20px;
+}
+
+.portfolio-title {
+  text-align: center;
+  font-size: 2.5rem;
+  margin-bottom: 40px;
+  color: #333;
+}
+
+.portfolio-section {
+  margin-bottom: 60px;
+}
+
+.portfolio-section h2 {
+  font-size: 1.8rem;
+  margin-bottom: 20px;
+  border-left: 5px solid #ffb347;
+  padding-left: 10px;
+}
+
+.portfolio-card {
+  background-color:#2C2C2C;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.portfolio-card img {
+  width: 100%;
+  height: 240px;
+  object-fit: cover;
+  border-bottom: 1px solid #eee;
+}
+
+.portfolio-caption {
+  font-weight: bold;
+  margin: 10px 0 4px;
+  color: #fffdfd;
+  padding-left: 10px;
+}
+
+.portfolio-card small {
+  color: #888;
+  font-size: 0.85rem;
+  margin-bottom: 10px;
+  display: block;
+ padding-left: 10px;
+}
+
+.hero-section {
+  background: url('https://www.shutterstock.com/image-photo/silhouette-young-woman-photographer-during-260nw-98855753.jpg') center/cover no-repeat;
+  color: white;
+  text-align: center;
+}
+
+.hero-overlay {
+  background: rgba(0,0,0,0.5);
+  padding: 40px;
+  margin: auto;
+  border-radius: 10px;
+  height: 250px;
+}
+
+.hero-overlay h1 {
+  font-size: 2.8rem;
+  margin-bottom: 15px;
+}
+
+.hero-overlay p {
+  font-size: 1.2rem;
+}
+
+
+.content-section {
+  padding: 50px 20px;
+  max-width: 1100px;
+  margin: auto;
+}
+
+.content-section h2 {
+  font-size: 2rem;
+  margin-bottom: 20px;
+  color: #ffffff;
+}
+
+.content-section p {
+  margin-bottom: 25px;
+}
+
+/* Timeline */
+.timeline {
+  border-left: 3px solid #ffbd59;
+  padding-left: 20px;
+}
+
+.timeline-item {
+  margin-bottom: 20px;
+}
+
+.timeline-item .year {
+  font-weight: bold;
+  color: #676767;
+}
+
+/* Skills Grid */
+.skills-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+}
+
+.skills-grid h3 {
+  margin-bottom: 10px;
+  color: #ffb347;
+}
+
+/* Awards Section */
+.awards-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.award-item {
+  flex: 1 1 250px;
+  background: #252525;
+  border-radius: 10px;
+  overflow: hidden;
+  text-align: center;
+}
+
+.award-item img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+}
+
+.award-item p {
+  padding: 10px;
+}
+
+.stats-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 20px;
+  text-align: center;
+}
+
+.stats-grid h3 {
+  font-size: 2rem;
+  color: #e67e22;
+}
+
+.stats-grid p {
+  font-weight: bold;
+  color: #555;
+}
+
+/* Messages Section Styles */
+.messages-section {
+  border-radius: 8px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+  padding: 25px;
+  margin-top: 40px;
+}
+
+.messages-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+  padding-bottom: 15px;
+  border-bottom: 1px solid #f0f0f0;
+}
+
+.messages-header h2 {
+  font-size: 1.4rem;
+  color: #ffb347;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin: 0;
+}
+
+.unread-badge {
+  background: #e74c3c;
+  color: white;
+  border-radius: 10px;
+  padding: 3px 8px;
+  font-size: 0.75rem;
+  margin-left: 8px;
+}
+
+.refresh-btn {
+  background: #f8f9fa;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  padding: 6px 12px;
+  font-size: 0.85rem;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  transition: all 0.2s;
+  color: black;
+}
+
+.refresh-btn:hover {
+  background: #e9ecef;
+}
+
+.no-messages {
+  text-align: center;
+  padding: 40px 20px;
+  color: #7f8c8d;
+  background: #f9f9f9;
+  border-radius: 6px;
+}
+
+.no-messages i {
+  font-size: 2rem;
+  margin-bottom: 15px;
+  color: #bdc3c7;
+}
+
+.no-messages p {
+  margin: 0;
+  font-size: 0.95rem;
+}
+
+/* Message Card Styles */
+.message-card {
+  border: 1px solid #eee;
+  border-radius: 6px;
+  padding: 20px;
+  margin-bottom: 15px;
+  transition: all 0.3s ease;
+}
+
+.message-card.unread {
+  border-left: 3px solid #3498db;
+  background: #f8fafc;
+}
+
+.message-header {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 12px;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.sender-info {
+  flex: 1;
+  min-width: 200px;
+}
+
+.sender-name {
+  font-weight: 600;
+  color: #2c3e50;
+  margin-bottom: 5px;
+  font-size: 1.05rem;
+}
+
+.sender-contact {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+  font-size: 0.85rem;
+  color: #7f8c8d;
+}
+
+.sender-email, .sender-phone {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.message-date {
+  font-size: 0.8rem;
+  color: #95a5a6;
+  white-space: nowrap;
+}
+
+.message-content {
+  margin: 15px 0;
+  line-height: 1.6;
+  color: #34495e;
+  font-size: 0.95rem;
+  padding: 10px 0;
+  border-top: 1px solid #f0f0f0;
+  border-bottom: 1px solid #f0f0f0;
+}
+
+.message-actions {
+  display: flex;
+  gap: 10px;
+  justify-content: flex-end;
+  padding-top: 10px;
+}
+
+
+.mark-read-btn, .delete-btn {
+  padding: 6px 12px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  font-size: 0.85rem;
+  transition: all 0.2s;
+}
+
+.mark-read-btn {
+  background: #e8f4fd;
+  color: #2980b9;
+}
+
+.mark-read-btn:hover {
+  background: #d4e6f7;
+}
+
+.delete-btn {
+  background: #fde8e8;
+  color: #e74c3c;
+}
+
+.delete-btn:hover {
+  background: #f9d5d5;
+}
+
+
+@media (max-width: 768px) {
+  .messages-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+  }
+  
+  .message-header {
+    flex-direction: column;
+  }
+  
+  .message-date {
+    margin-top: 5px;
+  }
+  
+  .sender-contact {
+    flex-direction: column;
+    gap: 5px;
+  }
+}
