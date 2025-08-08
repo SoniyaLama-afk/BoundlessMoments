@@ -90,11 +90,11 @@ const Contact = () => {
         </div>
 
         <div style={{ display: "flex", gap: "5px", alignItems: "center" }}>
-          <i class="fa-solid fa-envelope"></i>
+          <i className="fa-solid fa-envelope"></i>
           <p>Email: boundlessmoments80@gmail.com</p>
         </div>
         <div style={{ display: "flex", gap: "5px", alignItems: "center" }}>
-          <i class="fa-solid fa-phone"></i>
+          <i className="fa-solid fa-phone"></i>
           <p>Phone: +977-9800000000</p>
         </div>
       </div>
@@ -113,7 +113,7 @@ const Contact = () => {
                 gap:"40px"
               }}
             >
-              <i class="fa-solid fa-check-to-slot" style={{fontSize:"40px"}}></i>
+              <i className="fa-solid fa-check-to-slot" style={{fontSize:"40px"}}></i>
               <h2>Thank you! We'll be in touch shortly.</h2>
             </div>
           ) : (

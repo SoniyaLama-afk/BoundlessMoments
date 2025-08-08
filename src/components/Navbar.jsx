@@ -47,7 +47,7 @@ const Navbar = () => {
           to="/admin"
           className={({ isActive }) => (isActive ? "active-link" : "")}
         >
-          <i class="fa-solid fa-user" style={{color:"white"}}></i>
+          <i className="fa-solid fa-user" style={{color:"white"}}></i>
         </NavLink>
       </nav>
     </div>
