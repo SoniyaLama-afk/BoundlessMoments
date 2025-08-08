@@ -1,10 +1,12 @@
 import React from "react";
 import { NavLink } from "react-router-dom";
 import "./component.css";
+import logo from "./logo.png";
+
 const Navbar = () => {
   return (
     <div className="navbar">
-      <img className="logo" src="logo.png" alt="" />
+      <img className="logo" src={logo} alt="" />
       <nav style={{display:"flex", gap:"100px"}}>
         <ul className="navi">
           <li>
